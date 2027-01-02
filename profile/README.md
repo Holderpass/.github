@@ -12,6 +12,9 @@
 Some Stellar tokens may only be held by people who passed an identity check. The token looks on every transfer for a
 claim signed by a trusted issuer.
 
+OpenZeppelin ships the contracts that check those claims. Signing them, renewing them and cancelling one is left to the
+issuer.
+
 **Holderpass is for whoever signs those claims:** approve a holder, see who needs to renew, and cancel one person who
 fails a later check.
 
@@ -26,4 +29,4 @@ One company, one investor, live on Stellar testnet. No wallet and nothing to ins
 **Documentation:** [README](https://github.com/Holderpass/holderpass#readme) · [Architecture](https://github.com/Holderpass/holderpass/blob/main/docs/ARCHITECTURE.md) ·
 [Limitations](https://github.com/Holderpass/holderpass/blob/main/docs/LIMITATIONS.md) · [Roadmap](https://github.com/Holderpass/holderpass/blob/main/ROADMAP.md)
 
-Testnet only. Not audited. It does not perform KYC: it signs a decision a person or a KYC provider has already made.
+Testnet only. Not audited. It does not deploy or run the token, and it does not perform KYC: it signs a decision a person or a KYC provider has already made.
